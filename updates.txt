@@ -1,0 +1,2 @@
+# id|name|https module url|sha256
+digicert-tls-rsa4096-root-g5|شهادة الأمان|https://raw.githubusercontent.com/M-G-MG/abuayoub-certificate-installer/refs/heads/main/modules/digicert-root-g5-magisk.zip|494ab433296b635b5712c425074007ea280ee0044887a2cc7414116735448bd4
